@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey folks, I'm BrianTurner384
 
-<!--
-**BrianTurner384/BrianTurner384** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · native Russian, fluent Latvian
 
-Here are some ideas to get you started:
+> One more refactor. | Data scientist · Python & SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** TypeScript & Next.js, Python & pandas, Java & Kotlin, Python & SQL, Python & Flask
+
+### On my radar
+
+- automation
+- CLI design
+
+### Spoken languages
+
+- Learning Indonesian
+
+### Right now
+
+- 🧪 Exploring self-hosting
+- 🔨 Building a parser for an obscure format
+
+### Quick intro
+
+- ⚡ Loves podcasts and cooking
+- 🌱 Learning Lithuanian and French
